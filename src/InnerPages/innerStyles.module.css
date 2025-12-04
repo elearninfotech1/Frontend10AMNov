@@ -1,0 +1,33 @@
+.bread {
+    background-color: rgb(5, 103, 5)
+}
+
+.bread h1 {
+    color: #fff;
+    font-weight: 600;
+    padding: 20px 0px;
+    font-size: 2em;
+    text-align: center;
+}
+
+.addstudent form {
+    box-shadow: 1px 0px 17px -1px rgb(5 103 5);
+    padding: 30px;
+}
+
+.aboutus p {
+    text-align: justify;
+    line-height: 28px;
+}
+
+.aboutus h5 {
+    color: rgb(5, 103, 5);
+    font-size: 1.2rem;
+}
+
+.services .bx_shadow,
+.bookservices .bx_shadow {
+    box-shadow: 1px 0px 17px -1px rgb(5 103 5);
+    margin-bottom: 20px;
+    padding: 20px
+}

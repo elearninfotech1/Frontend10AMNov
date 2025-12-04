@@ -1,0 +1,38 @@
+.bread {
+    background-color: rgb(5, 103, 5)
+}
+
+.bread h1 {
+    color: #fff;
+    font-weight: 600;
+    padding: 20px 0px;
+    font-size: 2em;
+    text-align: center;
+}
+
+.adminlogin .bx_shadow {
+    box-shadow: 1px 0px 17px -1px rgb(5 103 5);
+    margin-bottom: 20px;
+    padding: 50px
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #000;
+}
+
+.adminsidebar {
+    list-style: none;
+}
+
+.adminsidebar li {
+    margin-bottom: 19px;
+}
+
+.adminsidebar li a {
+    color: #000;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+}
